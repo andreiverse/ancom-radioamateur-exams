@@ -50,7 +50,7 @@ def save_db(items):
 
 
 def scrape():
-    r = requests.get(URL, headers={"User-Agent": "my-scraper (you@example.com)"},
+    r = requests.get(URL, headers={"User-Agent": "https://github.com/andreiverse/ancom-radioamateur-exams"},
                      timeout=15, verify=False)
     r.raise_for_status()
     soup = BeautifulSoup(r.text, "html.parser")
